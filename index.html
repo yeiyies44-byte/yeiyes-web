@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yei — Jahdiel Guillen · Director Creativo · CDMX</title>
+<meta name="description" content="Jahdiel Guillen (Yei) es director creativo y artista visual en CDMX. Legit Superficial. Fundador de Yeiyes. Studio.">
+<meta name="keywords" content="Jahdiel Guillen, Yei, director creativo CDMX, artista visual México, Yeiyes Studio, Legit Superficial">
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #050a06;
+  --phosphor: #00ff41;
+  --phosphor2: #00cc33;
+  --cyan: #00ffcc;
+  --dim: rgba(0,255,65,0.07);
+  --border: rgba(0,255,65,0.15);
+  --border2: rgba(0,255,65,0.35);
+  --mono: 'Share Tech Mono', monospace;
+  --display: 'Orbitron', sans-serif;
+  --body: 'Rajdhani', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--phosphor);
+  font-family: var(--body);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.04) 2px, rgba(0,0,0,0.04) 4px);
+  pointer-events: none; z-index: 9999;
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 40px;
+  display: flex; justify-content: space-between; align-items: center;
+  background: rgba(5,10,6,0.92);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+}
+.nav-logo { font-family: var(--display); font-weight: 900; font-size: 16px; letter-spacing: 0.1em; text-shadow: 0 0 12px rgba(0,255,65,0.4); }
+.nav-links { display: flex; gap: 32px; }
+.nav-links a { font-family: var(--mono); font-size: 10px; letter-spacing: 0.3em; color: rgba(0,255,65,0.6); text-decoration: none; text-transform: uppercase; transition: color 0.2s; }
+.nav-links a:hover { color: var(--phosphor); }
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 120px 40px 80px;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+.hero-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.4em; color: rgba(0,255,65,0.4); margin-bottom: 16px; }
+.hero h1 { font-family: var(--display); font-size: clamp(48px, 9vw, 120px); font-weight: 900; line-height: 0.9; text-shadow: 0 0 60px rgba(0,255,65,0.25); }
+.hero h1 span { color: rgba(0,255,65,0.2); }
+.hero-sub { font-family: var(--mono); font-size: 13px; color: var(--phosphor2); margin-top: 28px; letter-spacing: 0.1em; }
+.hero-philosophy {
+  margin-top: 48px;
+  font-family: var(--display); font-size: clamp(14px, 2vw, 20px); font-weight: 700;
+  letter-spacing: 0.08em; color: rgba(0,255,65,0.5);
+  border-left: 2px solid var(--phosphor2); padding-left: 20px;
+}
+
+/* SECTIONS */
+section { padding: 80px 40px; border-bottom: 1px solid var(--border); max-width: 900px; }
+.section-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.4em; color: rgba(0,255,65,0.4); margin-bottom: 12px; text-transform: uppercase; }
+h2 { font-family: var(--display); font-size: clamp(24px, 4vw, 42px); font-weight: 700; margin-bottom: 24px; text-shadow: 0 0 20px rgba(0,255,65,0.2); }
+p { color: rgba(0,255,65,0.72); font-size: 17px; line-height: 1.85; max-width: 640px; }
+p + p { margin-top: 16px; }
+em { color: var(--phosphor); font-style: italic; }
+strong { color: var(--phosphor); }
+
+/* STUDIO GRID */
+.services { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 32px; }
+.service { background: var(--dim); border: 1px solid var(--border); padding: 24px; }
+.service h3 { font-family: var(--mono); font-size: 11px; letter-spacing: 0.3em; color: var(--phosphor2); margin-bottom: 8px; text-transform: uppercase; }
+.service p { font-size: 14px; max-width: none; }
+
+/* CONTACT */
+.contact-grid { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 32px; }
+.contact-link {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em;
+  border: 1px solid var(--border2); padding: 12px 20px;
+  color: var(--phosphor); text-decoration: none; text-transform: uppercase;
+  transition: background 0.2s;
+}
+.contact-link:hover { background: var(--dim); }
+
+/* FOOTER */
+footer { padding: 32px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.footer-left { font-family: var(--mono); font-size: 10px; color: rgba(0,255,65,0.35); letter-spacing: 0.2em; }
+.footer-right { font-family: var(--mono); font-size: 10px; color: rgba(0,255,65,0.35); letter-spacing: 0.2em; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">YEIYES.</div>
+  <div class="nav-links">
+    <a href="#about">Sobre Yei</a>
+    <a href="#studio">Studio</a>
+    <a href="#contact">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-label">// jahdiel guillen · director creativo · cdmx</div>
+  <h1>YEI<br><span>//</span></h1>
+  <div class="hero-sub">@yeiyies.artist · Yeiyes. S.A de C.V · CDMX · he/him</div>
+  <div class="hero-philosophy">Legit Superficial.</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">// sobre yei</div>
+  <h2>DIRECTOR<br>CREATIVO</h2>
+  <p><strong>Jahdiel Guillen</strong> — conocido como <strong>Yei</strong> — es director creativo y artista visual basado en Ciudad de México.</p>
+  <p>Su práctica cruza la cerámica, la dirección de arte y la curaduría estética bajo una sola filosofía: <em>Legit Superficial</em>. Para Yei, la superficie no es decoración: es la declaración. <em>Lo bello no se disculpa.</em></p>
+  <p>Su lenguaje visual opera desde lo que él llama <em>Matcha Tech</em>: el verde fósforo que comparten el cloroplasto y el monitor CRT. Biología y tecnología en la misma frecuencia. Naturaleza y código que no se contradicen — se reconocen.</p>
+</section>
+
+<!-- STUDIO -->
+<section id="studio">
+  <div class="section-label">// yeiyes. studio</div>
+  <h2>ESTUDIO<br>CREATIVO</h2>
+  <p>A través de <strong>Yeiyes.</strong>, su estudio creativo registrado en CDMX, trabaja en proyectos de identidad visual, dirección de arte y curaduría estética para marcas y proyectos culturales.</p>
+  <div class="services">
+    <div class="service">
+      <h3>Dirección de Arte</h3>
+      <p>Concepto visual, estética de campaña, supervisión de producción. Desde el brief hasta la entrega.</p>
+    </div>
+    <div class="service">
+      <h3>Identidad Visual</h3>
+      <p>Sistemas de marca con criterio filosófico propio. No solo marca — postura.</p>
+    </div>
+    <div class="service">
+      <h3>Curaduría Estética</h3>
+      <p>Selección y articulación de referencias visuales para proyectos editoriales, espaciales y digitales.</p>
+    </div>
+    <div class="service">
+      <h3>Arte Visual</h3>
+      <p>Cerámica y obra visual. Piezas bajo encargo y colecciones propias.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">// contacto</div>
+  <h2>TRABAJEMOS.</h2>
+  <p>Para proyectos, colaboraciones o prensa.</p>
+  <div class="contact-grid">
+    <a class="contact-link" href="mailto:yeiyies44@gmail.com">yeiyies44@gmail.com</a>
+    <a class="contact-link" href="https://www.instagram.com/yeiyies.artist/" target="_blank">@yeiyies.artist</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">YEIYES. S.A DE C.V · CDMX · MÉXICO</div>
+  <div class="footer-right">LEGIT SUPERFICIAL © 2026</div>
+</footer>
+
+</body>
+</html>
